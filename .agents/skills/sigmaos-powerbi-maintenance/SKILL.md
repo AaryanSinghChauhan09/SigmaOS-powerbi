@@ -1,6 +1,6 @@
 ---
 name: sigmaos-powerbi-maintenance
-description: Maintain SigmaOS-powerbi (sigmaos): Power BI Desktop launcher.
+description: "Maintain SigmaOS-powerbi (sigmaos): Power BI Desktop launcher."
 ---
 
 # SigmaOS-powerbi Maintenance & Parity Skill
