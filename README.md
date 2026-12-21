@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `powerbi_launcher`
 
+## CLI
+
+```
+sigmaos-powerbi — SigmaOS Power BI Desktop launcher
+
+Usage: sigmaos-powerbi [app-args...]
+
+Candidates (first available wins): powerbi-desktop
+Set SIGMAOS_POWERBI_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
