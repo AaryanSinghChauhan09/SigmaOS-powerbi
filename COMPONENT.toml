@@ -5,7 +5,7 @@
 [component]
 name = "sigmaos-powerbi"
 kind = "cli_tool"
-version = "1.0.0"
+version = "0.1.0"
 format = "source"
 id = "sigmaos-powerbi"
 license = "GPL-3.0-or-later"
