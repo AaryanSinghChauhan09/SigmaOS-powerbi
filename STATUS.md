@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  powerbi_launcher
+- Provides:  `powerbi_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
